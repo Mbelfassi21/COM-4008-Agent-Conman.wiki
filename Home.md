@@ -1,80 +1,71 @@
-Welcome to the COM-4008-Agent-Conman wiki!
+# COM-4008-Agent-Conman Wiki
 
-#backstory
-Floyd was a general in the army but then he was wrongly convicted due to an argument he had with the chiefs because they were corrupt, and he was against that. Now we need to help Floyd escape from jail and tell the world how bad and corrupt they are.​
+Welcome to the COM-4008-Agent-Conman project wiki! This page provides an overview of the game’s development, team members, gameplay features, and progress.
 
-#Team Members
-Mohamed Arham (22428286)
-Kareem (22402646)
-Sapna (22232983)
-Shazil (22401125)
-Mohamed Belfassi Tadini (22431592)
+#
+## Backstory
 
-#Inspiration
-The game draws from iconic designs such as Pac-Man and card-matching games but introduces a unique character—Agent Conman. The objective and storyline incorporate modern gaming elements like high scores, collectible rewards, and level progression.
+Floyd was once a decorated general in the army but was wrongly convicted after an argument with corrupt military leaders. As a result, Floyd was imprisoned, but his mission is clear: escape from jail, expose the corruption, and reveal the truth to the world.
 
-#Gameplay Features
-Avoid obstacles while progressing through levels.
-Collect coins and points for in-game purchases like new characters.
-Engage in progressively challenging levels with increasing difficulty.
+#
+## Team Members
 
-#Reward System
-High scores for accomplishments.
-Coins and points to unlock characters or upgrades.
+* Mohamed Arham (22428286)
+* Kareem (22402646)
+* Sapna (22232983)
+* Shazil (22401125)
+* Mohamed Belfassi Tadini (22431592)
 
-#Development Timeline
+#
+## Inspiration
+
+The game takes inspiration from classic arcade designs like Pac-Man and card-matching games, with a unique twist. Introducing the character Agent Conman, the gameplay merges elements of nostalgia with modern progression systems like high scores, collectible rewards, and level challenges.
+
+![](https://assetsio.gnwcdn.com/WiiUVC_SuperMarioBros_02_aVl3QuI.jpg?width=540&height=450&fit=bounds&quality=80&format=jpg&auto=webp)
+![](https://images.crazygames.com/games/fireboy-and-watergirl-the-forest-temple/cover-1586285142530.jpg?width=540&height=450&fit=bounds&quality=80&format=jpg&auto=webp)
+
+#
+## Gameplay Features
+
+* Objective: Collect All the Coins and finish the levels
+* Obstacles: Navigate through increasingly difficult levels while avoiding various obstacles.
+* Collectibles: Gather coins and points to unlock next levels.
+* Difficulty Curve: As players progress, the levels become progressively harder, testing their skill and strategy.
+
+#
+## Development Timeline
+
 12/11/2024
-Initial meeting: Team roles were assigned for professional management.
-Tools created:
-GitHub group for collaboration.
-Shared Excel and Word documents for ideas and progress tracking.
-Kareem completed an initial concept sketch of the gameplay.
+Initial meeting: Team roles were assigned for professional project management.
+Tools setup: Created a GitHub group for collaboration, shared Excel and Word documents for tracking ideas and progress.
+Concept Art: Kareem completed the initial concept sketch for the gameplay.
 
 14/11/2024
-Limited progress due to incomplete attendance. Planned to finalize the game concept and begin programming in the next meeting.
+Limited progress due to incomplete attendance.
+Plan: Finalize the game concept and begin programming in the next meeting.
 
 18/11/2024
-Mohamed presented a first draft of the game concept, including obstacles and rewards.
-Sapna contributed a card-matching game concept: match pairs to progress through levels.
-Shazil proposed a simplified Pac-Man-inspired maze game, focusing on mechanics with Pygame.
+Game Concept: Mohamed presented the first draft, including obstacles and rewards.
+Team input:
+Sapna suggested a card-matching mechanic.
+Shazil proposed a Pac-Man-inspired maze game using Pygame.
+Arham's platformer game which was a basic game with a goal
 
 25/11/2024
-Coding practice using Pygame:
-Shazil and Kareem tested foundational mechanics.
-The team collected character images and outlined the game storyline.
-Documented steps in PowerPoint.
+Coding practice: Shazil and Kareem tested foundational game mechanics using Pygame.
+Assets collection: The team gathered character images and outlined the storyline.
+Documentation: Progress was documented using PowerPoint.
 
 26/11/2024
-Full team meeting:
-Mohamed advanced the final project design.
+Full team meeting: Mohamed & Arham refined the final project design.
+Team progress:
 Kareem worked on the PowerPoint presentation.
-Sapna documented team progress.
-Completed the first draft of Agent Conman.
+Sapna documented team achievements.
+We Completed the first draft of Agent Conman.
 
 02/12/2024
-Began coding:
-Background elements.
-Surface arrays for game displays.
-Designed the game character.
-Finalized the PowerPoint presentation for assessment.
+Coding Begins: Implemented background elements and surface arrays for the game display.
+Character design: Finalized the game character's design.
+Presentation: Finalized PowerPoint for assessment.
 
-#Game Sketches
-Mohamed's Concept
-An obstacle-based runner game with collectible rewards.
-Focused on player skill to achieve high scores.
-Sapna's Sketch
-A card-matching game requiring memory skills to match pairs and progress to harder levels.
-Shazil's Pac-Man Concept
-Simplified version of Pac-Man, using Pygame for learning gameplay mechanics.
 
-#Development Tools
-Programming Framework: Pygame
-Collaboration Platforms:
-GitHub
-Excel
-Word
-Presentation: PowerPoint
-
-Mohamed’s obstacle-based game sketch.
-Sapna’s card-matching game layout.
-Shazil’s Pac-Man-inspired maze design.

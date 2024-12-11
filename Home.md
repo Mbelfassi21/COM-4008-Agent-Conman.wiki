@@ -22,7 +22,7 @@ Floyd was once a decorated general in the army but was wrongly convicted after a
 The game takes inspiration from classic arcade designs like Pac-Man and card-matching games, with a unique twist. Introducing the character Agent Conman, the gameplay merges elements of nostalgia with modern progression systems like high scores, collectible rewards, and level challenges.
 
 ![](https://assetsio.gnwcdn.com/WiiUVC_SuperMarioBros_02_aVl3QuI.jpg?width=540&height=450&fit=bounds&quality=80&format=jpg&auto=webp)
-![](https://images.crazygames.com/games/fireboy-and-watergirl-the-forest-temple/cover-1586285142530.jpg?width=500&height=450&fit=bounds&quality=80&format=jpg&auto=webp)
+![](https://images.crazygames.com/games/fireboy-and-watergirl-the-forest-temple/cover-1586285142530.jpg?width=540&height=450&fit=bounds&quality=80&format=jpg&auto=webp)
 
 #
 ## Gameplay Features

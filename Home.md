@@ -85,4 +85,19 @@ Presentation: Finalized PowerPoint for assessment.
 ![](https://github.com/Mbelfassi21/COM-4008-Agent-Conman/blob/main/GitHub%20Wiki%20Files/Picture%201.png?width=540&height=450&fit=bounds&quality=80&format=jpg&auto=webp)
 ![](https://github.com/Mbelfassi21/COM-4008-Agent-Conman/blob/main/GitHub%20Wiki%20Files/Picture%203.png)
 
+#
+## Development Tools 
+
+* Programming Framework: Pygame
+* Collaboration Platforms: GitHub, Excel, Word
+* Presentation: PowerPoint
+* Chracter & Background: Adobe Photoshop
+
+#
+## Images of initial Stages of the Game 
+
+![](https://github.com/Mbelfassi21/COM-4008-Agent-Conman/blob/main/GitHub%20Wiki%20Files/arham%20game.png)
+![](https://github.com/Mbelfassi21/COM-4008-Agent-Conman/blob/main/GitHub%20Wiki%20Files/initial%20Stage.jpg)
+
+
 

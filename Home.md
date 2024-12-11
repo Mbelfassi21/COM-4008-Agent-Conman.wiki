@@ -68,4 +68,21 @@ Coding Begins: Implemented background elements and surface arrays for the game d
 Character design: Finalized the game character's design.
 Presentation: Finalized PowerPoint for assessment.
 
+#
+## Game Sketches
+
+* Mohamed’s Concept
+  An obstacle-based runner game focused on player skill to achieve high scores, with collectible rewards along the way.
+
+* Sapna’s Concept
+  A card-matching game where players match pairs to progress through increasingly difficult levels.
+
+* Shazil’s Concept
+  A simplified Pac-Man-inspired maze game built using Pygame, focusing on core mechanics.
+
+![](https://github.com/Mbelfassi21/COM-4008-Agent-Conman/blob/main/GitHub%20Wiki%20Files/Picture%201.jpg?width=540&height=450&fit=bounds&quality=80&format=jpg&auto=webp)
+
+![](https://github.com/Mbelfassi21/COM-4008-Agent-Conman/blob/main/GitHub%20Wiki%20Files/Picture%201.png?width=540&height=450&fit=bounds&quality=80&format=jpg&auto=webp)
+![](https://github.com/Mbelfassi21/COM-4008-Agent-Conman/blob/main/GitHub%20Wiki%20Files/Picture%203.png)
+
 
